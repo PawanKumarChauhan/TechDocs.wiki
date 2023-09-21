@@ -42,6 +42,4 @@
 
 == Headings
 
-![image]
-
-
+![image](https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/9b14b3bd-8bdd-420d-ae47-f616da2430e0)
