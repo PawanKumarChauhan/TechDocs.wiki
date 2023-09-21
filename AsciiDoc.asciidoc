@@ -1,1 +1,39 @@
-This is my *first Wiki* page!
+= Introduction
+
+* Human-readable document format
+* Plaintext/lightweight markup language
+* Supports all the necessary structural elements
+* Equipped with features to modularize and reuse content
+* Used in various static site generators (for example, DocPad, LiquiDoc, etc.)
+* Files can be translated to the following formats:
+** Portable Document Format (PDF)
+** HyperText Markup Language (HTML)
+** *DocBook*: a semantic markup language for technical documentation
+** *Electronic Publication (EPUB)*: an e-book file format that uses the “.epub” file extension
+** *HTML Help (or Microsoft Compiled HTML Help)*: the online help format that uses the “.chm” extension
+** *Man Page (or Manual Page)*: a type of software documentation for Unix or Unix-like operating system
+* File name extensions:
+** .txt
+** .adoc
+** .asciidoc
+
+= History
+
+* Created in 2002 by:
+** Stuart Rackham
+** Matthew Peveler
+** Dan Allen
+** Michel Kramer, and others
+* Written in the Python programming language
+* *Initial Release*: November 25, 2002
+* *Stable Release*: 9.1.1 (September 18, 2021)
+
+= Why use AsciiDoc over Markdown?
+
+* Syntax is more concise than Markdown
+* Fulfills the objective of content reusability
+* Uses lesser number of markup characters than Markdown
+* Offers more power and flexibility by minimizing use of HTML tags
+* Suitable alternative to Markdown as the content grows and evolves
+* Creates more complex content with advanced formatting and custom markup elements
+* Handles all permutations of nested inline and block formatting where Markdown often fails
