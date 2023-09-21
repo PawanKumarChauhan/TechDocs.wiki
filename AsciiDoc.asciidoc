@@ -8,10 +8,10 @@
 * Files can be translated to the following formats:
 ** Portable Document Format (PDF)
 ** HyperText Markup Language (HTML)
-** *DocBook*: a semantic markup language for technical documentation
-** *Electronic Publication (EPUB)*: an e-book file format that uses the “.epub” file extension
-** *HTML Help (or Microsoft Compiled HTML Help)*: the online help format that uses the “.chm” extension
-** *Man Page (or Manual Page)*: a type of software documentation for Unix or Unix-like operating system
+** DocBook: a semantic markup language for technical documentation
+** Electronic Publication (EPUB): an e-book file format that uses the “.epub” file extension
+** HTML Help (or Microsoft Compiled HTML Help): the online help format that uses the “.chm” extension
+** Man Page (or Manual Page): a type of software documentation for Unix or Unix-like operating system
 * File name extensions:
 ** .txt
 ** .adoc
@@ -25,8 +25,8 @@
 ** Dan Allen
 ** Michel Kramer, and others
 * Written in the Python programming language
-* *Initial Release*: November 25, 2002
-* *Stable Release*: 9.1.1 (September 18, 2021)
+* Initial Release: November 25, 2002
+* Stable Release: 9.1.1 (September 18, 2021)
 
 = Why use AsciiDoc over Markdown?
 
@@ -54,4 +54,4 @@
 
 +====== This is Heading 6.+
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/42f305c2-c9c7-4502-97da-c73c2f1fb62e
+https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/21e64be0-4a58-4b5f-8d2b-83feb5af3f67
