@@ -1,4 +1,4 @@
-++= Introduction
+= Introduction
 
 * Human-readable document format
 * Plaintext/lightweight markup language
