@@ -54,4 +54,4 @@
 
 +====== This is Heading 6.+
 
-(https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/42f305c2-c9c7-4502-97da-c73c2f1fb62e)
+https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/42f305c2-c9c7-4502-97da-c73c2f1fb62e
