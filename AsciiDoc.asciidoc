@@ -42,4 +42,4 @@
 
 == Headings
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/2cdb7daa-3216-4ffc-bb7b-ea343fccbd7c
+++ = This is Heading 1.
