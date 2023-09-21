@@ -42,4 +42,4 @@
 
 == Headings
 
-https://github-production-user-asset-6210df.s3.amazonaws.com/62641560/269559947-9f9698b5-5635-4df7-92b1-0bb8c720ad7c.png
+image::headings.png[]
