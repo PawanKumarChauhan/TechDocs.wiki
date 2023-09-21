@@ -42,4 +42,4 @@
 
 == Headings
 
-(https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/9b14b3bd-8bdd-420d-ae47-f616da2430e0)
+![Headings](https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/9f9698b5-5635-4df7-92b1-0bb8c720ad7c)
