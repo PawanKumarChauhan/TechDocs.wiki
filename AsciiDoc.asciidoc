@@ -41,5 +41,3 @@
 = Syntax
 
 == Headings
-
-![image](https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/ee775ba4-557a-41bc-bcd8-1363462b5e68)
