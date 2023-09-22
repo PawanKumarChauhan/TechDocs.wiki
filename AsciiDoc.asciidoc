@@ -162,14 +162,14 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/68208886-f1
 
 === Description List
 
-+Item 1:: This is item 1 description.+
+Item 1:: This is item 1 description.
 
-+Item 2:: This is item 2 description.+
+Item 2:: This is item 2 description.
 
-+Item 3:: This is item 3 description.+
+Item 3:: This is item 3 description.
 
-+Item 4:: This is item 4 description.+
+Item 4:: This is item 4 description.
 
-+Item 5:: This is item 5 description.+
+Item 5:: This is item 5 description.
 
 https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/19f91462-9733-4974-b356-aa35067d91f7
