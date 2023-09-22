@@ -182,6 +182,6 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/19f91462-97
 
 *align*: left, right, or center (*align=left, right, or center*)
 
-*Note*: If the macro’s attribute list is empty (+*e.g., image::filename.image_format[]*+), the original sized image is displayed, which is aligned centrally on the page.
+*Note*: If the macro’s attribute list is empty (*e.g., image::filename.image_format[]*), the original sized image is displayed, which is aligned centrally on the page.
 
 https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/bf042bb7-ab7e-4964-a683-518a1f414981
