@@ -58,6 +58,22 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/1484a1f8-60
 
 == Text formatting
 
-=== Bold
++This is *bold*.+
 
-This is *bold*.
++This is _italic_.+
+
++This is *bold* and _italic_.+
+
++This is `code style`.+
+
++This is #highlight#.+
+
++This is [.underline]#underline#.+
+
++This is [line-through]#strikethrough#.+
+
++This is ^super^script.+
+
++This is ~sub~script.+
+
+https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/c6e25516-7c78-4239-95c8-a1b4d2c7d180
