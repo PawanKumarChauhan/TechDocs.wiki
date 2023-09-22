@@ -130,7 +130,7 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/8e658371-ef
 
 +* Double DES+
 
-* Triple DES+
++* Triple DES+
 
 +Asymmetric Key:::+
 
