@@ -80,7 +80,7 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/0adcfdaf-b3
 
 == Lists
 
-=== Ordered Lists
+=== Ordered List
 
 +. This is Step 1.+
 
@@ -96,7 +96,7 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/0adcfdaf-b3
 
 https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/9a654822-3c64-42e2-97b5-8f04741f5b94
 
-=== Unordered Lists
+=== Unordered List
 
 +* AsciiDoc+
 
@@ -112,7 +112,7 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/9a654822-3c
 
 https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/8e658371-efad-4cc4-bc59-5b89156264c3
 
-=== Mixed Lists
+=== Mixed List
 
 +Cryptography::+
 
@@ -140,7 +140,7 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/8e658371-ef
 
 https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/d7625ba1-e5f9-4d27-8e02-66c29b605f90
 
-=== Checklists
+=== Checklist
 
 +* [*] Checked+
 
@@ -159,3 +159,17 @@ You can also use "x" inside the square brackets.
 +* [ ] Not checked+
 
 https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/68208886-f1f5-47cb-b903-90879249457f
+
+=== Description List
+
++Item 1:: This is item 1 description.+
+
++Item 2:: This is item 2 description.+
+
++Item 3:: This is item 3 description.+
+
++Item 4:: This is item 4 description.+
+
++Item 5:: This is item 5 description.+
+
+https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/19f91462-9733-4974-b356-aa35067d91f7
