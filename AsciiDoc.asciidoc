@@ -28,7 +28,7 @@
 * Initial Release: November 25, 2002
 * Stable Release: 9.1.1 (September 18, 2021)
 
-= Why use AsciiDoc over Markdown?
+= AsciiDoc vs Markdown
 
 * Syntax is more concise than Markdown
 * Fulfills the objective of content reusability
@@ -42,7 +42,7 @@
 
 == Headings
 
-+= This is Heading 1.+
+= This is Heading 1.+
 
 +== This is Heading 2.+
 
