@@ -141,3 +141,9 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/8e658371-ef
 https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/d7625ba1-e5f9-4d27-8e02-66c29b605f90
 
 === Checklists
+
++* [*] Checked+
+
++* [*] Also checked+
+
++* [ ] Not checked+
