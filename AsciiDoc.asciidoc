@@ -90,9 +90,9 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/0adcfdaf-b3
 
 +. This is Step 4.+
 
-+. This is Step 4a.+
++.. This is Step 4a.+
 
-+. This is Step 4b.+
++.. This is Step 4b.+
 
 === Unordered Lists
 
