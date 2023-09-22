@@ -82,6 +82,18 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/0adcfdaf-b3
 
 === Ordered Lists
 
++. This is Step 1.+
+
++. This is Step 2.+
+
++. This is Step 3.+
+
++. This is Step 4.+
+
++. This is Step 4a.+
+
++. This is Step 4b.+
+
 === Unordered Lists
 
 === Mixed Lists
