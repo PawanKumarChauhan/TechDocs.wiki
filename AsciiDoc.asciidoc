@@ -162,7 +162,7 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/68208886-f1
 
 === Description List
 
-Item 1:: This is item 1 description.
++Item 1::+ +This is item 1 description.+
 
 Item 2:: This is item 2 description.
 
