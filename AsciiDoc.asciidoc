@@ -55,3 +55,9 @@
 +====== This is Heading 6.+
 
 https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/1484a1f8-60bb-4800-bb25-3790098ce650
+
+== Text formatting
+
+=== Bold
+
+This is *bold*.
