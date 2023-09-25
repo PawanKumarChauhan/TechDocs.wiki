@@ -340,9 +340,11 @@ To create a table with the header row, enter the first row directly after the op
 
 https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/7b679d81-9362-403f-bdb6-cc87c00c51f9
 
-=== Span columns in table without header row
+=== Span columns in table without the header row
 
-+.Span columns in table without header row+
+To span columns in table without the header row, use the following syntax:
+
++.Span columns in table without the header row+
 
 +|===+
 
@@ -356,7 +358,7 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/7b679d81-93
 
 *Rendered as*:
 
-.Span columns in table without header row
+.Span columns in table without the header row
 |===
 |Column 1, Row 1|Column 2, Row 1|Column 3, Row 1
 2+|Span columns 1 and 2|Column 3, Row 2
