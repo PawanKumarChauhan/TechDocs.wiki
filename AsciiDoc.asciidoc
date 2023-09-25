@@ -193,3 +193,14 @@ The inline image macro, indicated by a single colon (:), is used for displaying 
 +image:imagename.imageformat[,size]+
 
 https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/8f69f5fa-a544-44f5-bfc6-c730a23b2e71
+
+== Admonitions
+
+=== NOTE
+
++[NOTE]+
++====+
++This is NOTE.+
++====+
+
+https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/aebaed9a-44b0-4f9a-b63d-9a01f7731162
