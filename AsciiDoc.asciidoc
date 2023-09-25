@@ -124,7 +124,19 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/038aa343-f3
 
 +- MadCap Flare+
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/8e658371-efad-4cc4-bc59-5b89156264c3
+*Rendered as*:
+
+* AsciiDoc
+
+* DocBook
+
+* Markdown
+
+* Structured Authoring
+
+- DITA XML
+
+- MadCap Flare
 
 === Mixed List
 
