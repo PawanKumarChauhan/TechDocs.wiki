@@ -164,7 +164,31 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/038aa343-f3
 
 +. DSA+
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/d7625ba1-e5f9-4d27-8e02-66c29b605f90
+*Rendered as*:
+
+Cryptography::
+
+Symmetric Key:::
+
+. Advanced Encryption Standard
+
+* AES 128-bit
+
+* AES 192-bit
+
+* AES 256-bit
+
+. Data Encryption Standard
+
+* Double DES
+
+* Triple DES
+
+Asymmetric Key:::
+
+. RSA
+
+. DSA
 
 === Checklist
 
