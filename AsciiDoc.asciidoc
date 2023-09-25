@@ -45,9 +45,8 @@ AsciiDoc:
 * Fulfills the objective of content reusability
 * Uses lesser number of markup characters than Markdown
 * Offers more power and flexibility by minimizing use of HTML tags
-* Suitable alternative to Markdown as the content grows and evolves
 * Creates more complex content with advanced formatting and custom markup elements
-* Handles all permutations of nested inline and block formatting where Markdown often fails
+* Handles all permutations of nested inline and block formatting where Markdown often fails and a suitable alternative to Markdown as the content grows and evolves
 
 = Syntax
 
