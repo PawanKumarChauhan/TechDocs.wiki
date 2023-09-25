@@ -278,7 +278,15 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/8f69f5fa-a5
 
 +====+
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/b684bac4-6821-47ec-91f9-17e82d2fc033
+*Rendered as*:
+
+[NOTE]
+
+====
+
+This is NOTE.
+
+====
 
 === TIP
 
