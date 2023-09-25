@@ -198,7 +198,13 @@ Asymmetric Key:::
 
 +* [ ] Not checked+
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/eb290481-f7b2-4c23-8c9b-fc01be402188
+*Rendered as:*
+
+* [*] Checked
+
+* [*] Also checked
+
+* [ ] Not checked
 
 You can also use "x" inside the square brackets.
 
@@ -208,7 +214,13 @@ You can also use "x" inside the square brackets.
 
 +* [ ] Not checked+
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/68208886-f1f5-47cb-b903-90879249457f
+*Rendered as*:
+
+* [x] Checked
+
+* [x] Also checked
+
+* [ ] Not checked
 
 === Description List
 
