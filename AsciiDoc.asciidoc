@@ -358,7 +358,7 @@ Refer to <<Introduction>> section for AsciiDoc details.
 
 === Table without the header row
 
-To create a table without the header row, enter all rows after the opening table delimiter (|===) without a blank line.
+To create a table without the header row, enter all rows after the opening table delimiter (|===) without a blank line. Use the following syntax:
 
 +.Table without the header row+
 
@@ -385,7 +385,7 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/f26b87f9-79
 
 === Table with the header row
 
-To create a table with the header row, enter the first row directly after the opening table delimiter (|===), enter one blank line, and then enter the remaining rows.
+To create a table with the header row, enter the first row directly after the opening table delimiter (|===), enter one blank line, and then enter the remaining rows. Use the following syntax:
 
 +.Table with the header row+
 
@@ -413,7 +413,7 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/7b679d81-93
 
 === Span columns in table without the header row
 
-To span columns in table without the header row, use the following syntax:
+To span columns in table without the header row, enter all rows after the opening table delimiter (|===) without a blank line. Use the following syntax:
 
 +.Span columns in table without the header row+
 
@@ -439,7 +439,7 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/1d2c6eb1-45
 
 === Span columns in table with the header row
 
-To span columns in table with the header row, use the following syntax:
+To span columns in table with the header row, enter the first row directly after the opening table delimiter (|===), enter one blank line, and then enter the remaining rows. Use the following syntax:
 
 +.Span columns in table with the header row+
 
@@ -466,7 +466,7 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/b464812d-24
 
 === Span rows in table without the header row
 
-To span rows in table without the header row, use the following syntax:
+To span rows in table without the header row, enter all rows after the opening table delimiter (|===) without a blank line. Use the following syntax:
 
 +.Span rows in table without the header row+
 
