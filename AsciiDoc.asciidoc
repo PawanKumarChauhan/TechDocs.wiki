@@ -255,3 +255,11 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/25544796-d6
 +====+
 
 https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/f0c4e5fd-37fc-4559-be42-cc67614b7284
+
+== Links
+
+=== Link to external web pages
+
++https://asciidoc.org/[AsciiDoc]+
+
+https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/6619cd78-e837-4f35-afc4-a12dd0f0a78d
