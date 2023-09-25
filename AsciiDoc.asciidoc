@@ -92,9 +92,9 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/038aa343-f3
 
 +. This is Step 4.+
 
-+.. This is Step 4a.+
++.. This is Step 4(i).+
 
-+.. This is Step 4b.+
++.. This is Step 4(ii).+
 
 *Rendered as*:
 
