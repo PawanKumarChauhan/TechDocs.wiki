@@ -337,3 +337,5 @@ To create a table with the header row, enter the first row directly after the op
 |Column 1, Row 2|Column 2, Row 2|Column 3, Row 2
 |Column 1, Row 3|Column 2, Row 3|Column 3, Row 3
 |===
+
+https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/a5bac8e6-a802-4a3d-8a63-79a6926b674b
