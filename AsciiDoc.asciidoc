@@ -231,3 +231,27 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/09c602d2-d5
 +====+
 
 https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/9fea2765-86c1-454d-a4c9-2e764f35a55b
+
+=== CAUTION
+
++[CAUTION]+
+
++====+
+
++This is CAUTION.+
+
++====+
+
+https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/25544796-d6a6-4fe9-9829-ba218ffa86e4
+
+=== WARNING
+
++[WARNING]+
+
++====+
+
++This is WARNING.+
+
++====+
+
+https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/f0c4e5fd-37fc-4559-be42-cc67614b7284
