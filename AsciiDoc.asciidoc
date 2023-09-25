@@ -96,7 +96,19 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/038aa343-f3
 
 +.. This is Step 4b.+
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/9a654822-3c64-42e2-97b5-8f04741f5b94
+*Rendered as*:
+
+. This is Step 1.
+
+. This is Step 2.
+
+. This is Step 3.
+
+. This is Step 4.
+
+.. This is Step 4a.
+
+.. This is Step 4b.
 
 === Unordered List
 
