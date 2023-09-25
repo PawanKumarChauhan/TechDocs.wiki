@@ -310,3 +310,30 @@ To create a table without the header row, enter all rows after the opening table
 |===
 
 https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/f26b87f9-7992-4b4f-9dce-cd4c656f32a1
+
+=== Table with the header row
+
+To create a table with the header row, enter the first row directly after the opening table delimiter (|===), enter one blank line, and then enter the remaining rows.
+
++.Table with the header row+
+
++|===+
+
++|Column 1, Row 1|Column 2, Row 1|Column 3, Row 1+
+
+
++|Column 1, Row 2|Column 2, Row 2|Column 3, Row 2+
+
++|Column 1, Row 3|Column 2, Row 3|Column 3, Row 3+
+
++|===+
+
+*Rendered as*:
+
+.Table without the header row
+|===
+|Column 1, Row 1|Column 2, Row 1|Column 3, Row 1
+
+|Column 1, Row 2|Column 2, Row 2|Column 3, Row 2
+|Column 1, Row 3|Column 2, Row 3|Column 3, Row 3
+|===
