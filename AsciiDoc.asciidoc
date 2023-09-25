@@ -199,8 +199,11 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/8f69f5fa-a5
 === NOTE
 
 +[NOTE]+
+
 +====+
+
 +This is NOTE.+
+
 +====+
 
 https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/aebaed9a-44b0-4f9a-b63d-9a01f7731162
