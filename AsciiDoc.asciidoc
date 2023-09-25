@@ -334,7 +334,9 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/f0c4e5fd-37
 
 +https://asciidoc.org/[AsciiDoc]+
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/6619cd78-e837-4f35-afc4-a12dd0f0a78d
+*Rendered as*:
+
+https://asciidoc.org/[AsciiDoc]
 
 === Link to pages/sections within the project
 
