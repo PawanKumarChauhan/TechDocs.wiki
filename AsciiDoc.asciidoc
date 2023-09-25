@@ -247,11 +247,8 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/25544796-d6
 === WARNING
 
 +[WARNING]+
-
 +====+
-
 +This is WARNING.+
-
 +====+
 
 https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/f0c4e5fd-37fc-4559-be42-cc67614b7284
