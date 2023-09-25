@@ -76,7 +76,25 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/1484a1f8-60
 
 +This is ~sub~script.+
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/0adcfdaf-b3e9-465b-bbdb-0306837b6d9b
+*Rendered as*:
+
+This is *bold*.
+
+This is _italic_.
+
+This is *bold* and _italic_.
+
+This is `code style`.
+
+This is #highlight#.
+
+This is [.underline]#underline#.
+
+This is [line-through]#strikethrough#.
+
+This is ^super^script.
+
+This is ~sub~script.
 
 == Lists
 
