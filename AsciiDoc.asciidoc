@@ -281,3 +281,16 @@ If the section “Introduction” is available on the same page and you want to 
 *Rendered as*:
 
 Refer to <<Introduction>> section for AsciiDoc details.
+
+== Tables
+
+=== Table without the header row
+
+To create a table without the header row, enter all rows after the opening table delimiter (|===) without a blank line.
+
+.Table without the header row
+|===
+|Column 1, Row 1|Column 2, Row 1|Column 3, Row 1
+|Column 1, Row 2|Column 2, Row 2|Column 3, Row 2
+|Column 1, Row 3|Column 2, Row 3|Column 3, Row 3
+|===
