@@ -76,25 +76,9 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/1484a1f8-60
 
 +This is ~sub~script.+
 
-*Rendered as*:
++This is ~sub~script.+
 
-This is *bold*.
-
-This is _italic_.
-
-This is *bold* and _italic_.
-
-This is `code style`.
-
-This is #highlight#.
-
-This is [.underline]#underline#.
-
-This is [line-through]#strikethrough#.
-
-This is ^super^script.
-
-This is ~sub~script.
+https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/038aa343-f362-42cc-96d0-2cee2b2fd225
 
 == Lists
 
@@ -265,8 +249,11 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/25544796-d6
 === WARNING
 
 +[WARNING]+
+
 +====+
+
 +This is WARNING.+
+
 +====+
 
 https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/f0c4e5fd-37fc-4559-be42-cc67614b7284
