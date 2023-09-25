@@ -321,8 +321,6 @@ To create a table with the header row, enter the first row directly after the op
 
 +|Column 1, Row 1|Column 2, Row 1|Column 3, Row 1+
 
-
-
 +|Column 1, Row 2|Column 2, Row 2|Column 3, Row 2+
 
 +|Column 1, Row 3|Column 2, Row 3|Column 3, Row 3+
@@ -376,8 +374,6 @@ To span columns in table with the header row, use the following syntax:
 +|===+
 
 +|Column 1, Row 1|Column 2, Row 1|Column 3, Row 1+
-
-
 
 +2++|Span columns 1 and 2|Column 3, Row 2
 
