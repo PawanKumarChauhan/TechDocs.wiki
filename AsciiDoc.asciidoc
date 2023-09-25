@@ -176,20 +176,20 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/19f91462-97
 
 == Images
 
-+image::imagename.image_format[,size,align]+
++image::imagename.imageformat[,size,align]+
 
 *size*: the maximum width of the image
 
 *align*: left, right, or center (*align=left, right, or center*)
 
-*Note*: If the macro’s attribute list is empty (*e.g., image::imagename.image_format[]*), the original sized image is displayed, which is aligned centrally on the page.
+*Note*: If the macro’s attribute list is empty (*e.g., image::imagename.imageformat[]*), the original sized image is displayed, which is aligned centrally on the page.
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/4bf37896-e921-48e4-9b44-0b9211677ad3
+https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/caa8e3ca-ee8e-48f9-b17b-5e5be771376f
 
 == Icons
 
 The inline image macro, indicated by a single colon (:), is used for displaying small images and icons directly in the flow of a sentence.
 
-+image:imagename.image_format[,size]+
++image:imagename.imageformat[,size]+
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/4f56f107-5725-4b40-8e4e-40034bdbfe09
+https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/8f69f5fa-a544-44f5-bfc6-c730a23b2e71
