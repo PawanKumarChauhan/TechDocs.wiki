@@ -386,6 +386,8 @@ To span columns in table with the header row, use the following syntax:
 
 +|===+
 
+Here 2+ is the number of columns you want to span. To span three columns, use 3+.
+
 *Rendered as*:
 
 .Span columns in table with the header row
@@ -395,3 +397,5 @@ To span columns in table with the header row, use the following syntax:
 2+|Span columns 1 and 2|Column 3, Row 2
 |Column 1, Row 3|Column 2, Row 3|Column 3, Row 3
 |===
+
+https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/dfe60b57-2776-462f-a899-5eb9ea4d83e5
