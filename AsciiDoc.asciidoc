@@ -269,3 +269,9 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/6619cd78-e8
 +<<filename.adoc#sectionname,Click here>>+
 
 https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/a56b48be-1f93-40d5-8018-9d1f380f6a07
+
+=== Link to a section on the same page
+
+If the section “Introduction” is available on the same page and you want to add link to this section, use the following syntax:
+
+Refer to <<Introduction>> section for details.
