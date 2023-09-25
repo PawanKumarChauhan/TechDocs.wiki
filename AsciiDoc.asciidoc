@@ -539,3 +539,16 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/4305865c-e1
 ```
 This is a code block.
 ```
+*Second option*
+
++----+
+
+*This is a code block.+
+
++----+
+
+*Rendered as*:
+
+----
+This is a code block.
+----
