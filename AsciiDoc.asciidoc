@@ -1,21 +1,30 @@
 = Introduction
 
+AsciiDoc is:
+
 * Human-readable document format
 * Plaintext/lightweight markup language
-* Supports all the necessary structural elements
 * Equipped with features to modularize and reuse content
-* Used in various static site generators (for example, DocPad, LiquiDoc, etc.)
-* Files can be translated to the following formats:
-** Portable Document Format (PDF)
-** HyperText Markup Language (HTML)
-** DocBook: a semantic markup language for technical documentation
-** Electronic Publication (EPUB): an e-book file format that uses the “.epub” file extension
-** HTML Help (or Microsoft Compiled HTML Help): the online help format that uses the “.chm” extension
-** Man Page (or Manual Page): a type of software documentation for Unix or Unix-like operating system
-* File name extensions:
-** .txt
-** .adoc
-** .asciidoc
+* Used in various static site generators (for example, DocPad, LiquiDoc, etc.) and supports all the necessary structural elements
+
+=== File formats
+
+Files can be translated to the following formats:
+
+* Portable Document Format (PDF)
+* HyperText Markup Language (HTML)
+* DocBook: a semantic markup language for technical documentation
+* Electronic Publication (EPUB): an e-book file format that uses the “.epub” file extension
+* HTML Help (or Microsoft Compiled HTML Help): the online help format that uses the “.chm” extension
+* Man Page (or Manual Page): a type of software documentation for Unix or Unix-like operating system
+
+=== File extensions
+
+Following are the file name extensions:
+
+* .txt
+* .adoc
+* .asciidoc
 
 = History
 
@@ -29,6 +38,8 @@
 * Stable Release: 9.1.1 (September 18, 2021)
 
 = AsciiDoc vs Markdown
+
+AsciiDoc:
 
 * Syntax is more concise than Markdown
 * Fulfills the objective of content reusability
