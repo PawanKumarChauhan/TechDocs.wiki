@@ -1,11 +1,8 @@
 = Introduction
 
-AsciiDoc is:
+AsciiDoc is a human-readable document format. It is a plaintext/lightweight markup language for creating technical documentation. It is packed with semantic elements and equipped with features to modularize and reuse content. It supports all the structural elements necessary for writing notes, documentation, articles, books, eBooks, slideshows, web pages, technical manuals, blogs, etc.
 
-* Human-readable document format
-* Plaintext/lightweight markup language
-* Equipped with features to modularize and reuse content
-* Used in various static site generators (for example, DocPad, LiquiDoc, etc.) and supports all the necessary structural elements
+AsciiDoc is used in various static site generators (for example, DocPad, LiquiDoc, etc.). https://gist.github.com/briandominick/e5754cc8438dd9503d936ef65fffbb2d/[Click here] to view list of static site generators that support AsciiDoc sourcing.
 
 === File formats
 
