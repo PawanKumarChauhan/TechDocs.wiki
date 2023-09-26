@@ -1,6 +1,6 @@
 = Introduction
 
-AsciiDoc is a human-readable document format. It is a plaintext/lightweight markup language for creating technical documentation. It is packed with semantic elements and equipped with features to modularize and reuse content. It supports all the structural elements necessary for writing notes, documentation, articles, books, eBooks, slideshows, web pages, technical manuals, blogs, etc.
+AsciiDoc is a human-readable document format and plaintext/lightweight markup language used for creating technical documentation. It is packed with semantic elements and equipped with features to modularize and reuse content. It supports all the structural elements necessary for writing notes, documentation, articles, books, eBooks, slideshows, web pages, technical manuals, blogs, etc.
 
 AsciiDoc is used in various static site generators (for example, DocPad, LiquiDoc, etc.). https://gist.github.com/briandominick/e5754cc8438dd9503d936ef65fffbb2d/[Click here] to view list of static site generators that support AsciiDoc sourcing.
 
@@ -25,14 +25,12 @@ Following are the file name extensions:
 
 = History
 
-* Created in 2002 by:
-** Stuart Rackham
-** Matthew Peveler
-** Dan Allen
-** Michel Kramer, and others
-* Written in the Python programming language
-* Initial Release: November 25, 2002
-* Stable Release: 9.1.1 (September 18, 2021)
+Stuart Rackham, Matthew Peveler, Dan Allen, Michel Kramer, and others created AsciiDoc in 2002. It is written in the Python programming language.
+
+* Initial release: November 25, 2002
+* Stable release: 10.2.0 (May 22, 2022)
+
+Refer to https://en.wikipedia.org/wiki/AsciiDoc/[AsciiDoc] for details.
 
 = AsciiDoc vs Markdown
 
