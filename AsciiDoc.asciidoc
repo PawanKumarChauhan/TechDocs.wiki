@@ -2,7 +2,7 @@
 
 AsciiDoc is a human-readable document format and plaintext/lightweight markup language used for creating technical documentation. It is packed with semantic elements and equipped with features to modularize and reuse content. It supports all the structural elements necessary for writing notes, documentation, articles, books, eBooks, slideshows, web pages, technical manuals, blogs, etc.
 
-AsciiDoc is used in various static site generators (for example, DocPad, LiquiDoc, etc.). https://gist.github.com/briandominick/e5754cc8438dd9503d936ef65fffbb2d[Click here] to view list of static site generators that support AsciiDoc sourcing.
+AsciiDoc is used in various static site generators (for example, DocPad, LiquiDoc, etc.). https://gist.github.com/briandominick/e5754cc8438dd9503d936ef65fffbb2d/[Click here] to view list of static site generators that support AsciiDoc sourcing.
 
 === File formats
 
@@ -25,18 +25,22 @@ Following are the file name extensions:
 
 = History
 
-Stuart Rackham, Matthew Peveler, Dan Allen, Michel Kramer, and others created AsciiDoc in 2002. It is written in the Python programming language. Refer to https://en.wikipedia.org/wiki/AsciiDoc[Wikipedia] for details.
+Stuart Rackham, Matthew Peveler, Dan Allen, Michel Kramer, and others created AsciiDoc in 2002. It is written in the Python programming language.
+
+* Initial release: November 25, 2002
+* Stable release: 10.2.0 (May 22, 2022)
 
 = AsciiDoc vs Markdown
 
-AsciiDoc:
+AsciiDoc is a suitable alternative to Markdown as the content grows and evolves. Following are the advantages of using AsciiDoc over Markdown:
 
 * Syntax is more concise than Markdown
 * Fulfills the objective of content reusability
-* Uses lesser number of markup characters than Markdown
-* Offers more power and flexibility by minimizing use of HTML tags
-* Creates more complex content with advanced formatting and custom markup elements
-* Handles all permutations of nested inline and block formatting where Markdown often fails and a suitable alternative to Markdown as the content grows and evolves
+* Uses a consistent formatting scheme (i.e., it has consistent patterns)
+* Handles all permutations of nested inline and block formatting where Markdown often fails
+* Uses the same number of markup characters or less when compared to Markdown in nearly all cases
+* Handles cases that Markdown doesn’t, such as a proper approach to inner-word markup, source code blocks, and block-level images
+* Offers power and flexibility without requiring the use of HTML or “flavors” for essential syntax such as tables, description lists, admonitions, table of contents, etc.
 
 = Syntax
 
