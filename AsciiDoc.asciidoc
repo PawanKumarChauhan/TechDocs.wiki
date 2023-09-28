@@ -1,4 +1,4 @@
-= Introduction
+= Introductio
 
 AsciiDoc is a human-readable document format and plaintext/lightweight markup language used for creating technical documentation. It is packed with semantic elements and equipped with features to modularize and reuse content. It supports all the structural elements necessary for writing notes, documentation, articles, books, eBooks, slideshows, web pages, technical manuals, blogs, etc.
 
