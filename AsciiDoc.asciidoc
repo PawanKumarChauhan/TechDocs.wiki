@@ -559,7 +559,7 @@ This is a code block.
 
 === Footnotes
 
-AsciiDoc provides the footnote macro for adding footnotes to the document. A footnote is a reference to an item in a footnote list. The footnote is defined in AsciiDoc at the location of the reference but the text is extracted to an item in the footnote list.
+AsciiDoc provides the `footnote` macro for adding footnotes to the document. A footnote is a reference to an item in a footnote list. The footnote is defined in AsciiDoc at the location of the reference but the text is extracted to an item in the footnote list.
 
 *Footnote macro syntax*
 
