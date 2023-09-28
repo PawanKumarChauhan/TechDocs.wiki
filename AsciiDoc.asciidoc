@@ -565,7 +565,7 @@ AsciiDoc provides the `footnote` macro for adding footnotes to the document. A f
 
 The text of the footnote is defined between the square brackets of the `footnote` macro. Use the following syntax:
 
-+footnote:[text]+.
++footnote:[text]+
 
 *Examples*:
 
@@ -578,3 +578,19 @@ The text of the footnote is defined between the square brackets of the `footnote
 Firstfootnote:[This is the first footnote.]
 
 Secondfootnote:[This is the second footnote.]
+
+The `footnote` macro accepts an optional ID using the target of the macro. Specifying an ID allows you to refer to that same footnote from multiple locations in the document. To make a reference to a previously defined footnote, specify the ID in the target without specifying text. Use the following syntax:
+
++footnote:id[specify the footnote number you want to refer]+
+
+*Examples*:
+
++footnote:id[1]+
+
++footnote:id[1]+
+
+*Rendered as*:
+
+footnote:id[1]
+
+footnote:id[1]
