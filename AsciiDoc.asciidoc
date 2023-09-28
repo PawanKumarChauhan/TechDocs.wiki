@@ -565,7 +565,7 @@ AsciiDoc provides the `footnote` macro for adding footnotes to the document. A f
 
 The text of the footnote is defined between the square brackets of the `footnote` macro. Use the following syntax:
 
-+(footnote:[text])+.
++footnote:[text]+.
 
 *Examples*:
 
