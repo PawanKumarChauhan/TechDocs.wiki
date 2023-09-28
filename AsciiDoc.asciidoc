@@ -557,11 +557,11 @@ This is a code block.
 This is a code block.
 ----
 
-=== Footnotes
+== Footnotes
 
 AsciiDoc provides the `footnote` macro for adding footnotes to the document. A footnote is a reference to an item in a footnote list. The footnote is defined in AsciiDoc at the location of the reference, but the text is extracted to an item in the footnote list.
 
-*Footnote macro syntax*
+=== Footnote macro syntax*
 
 The text of the footnote is defined between the square brackets of the `footnote` macro. Use the following syntax:
 
@@ -573,11 +573,19 @@ The text of the footnote is defined between the square brackets of the `footnote
 
 +Secondfootnote:[This is the second footnote.]+
 
++Thirdfootnote:[This is the third footnote.]+
+
++Fourthfootnote:[This is the fourth footnote.]+
+
 *Rendered as*:
 
 Firstfootnote:[This is the first footnote.]
 
 Secondfootnote:[This is the second footnote.]
+
+Thirdfootnote:[This is the third footnote.]
+
+Fourthfootnote:[This is the fourth footnote.]
 
 The `footnote` macro accepts an optional ID using the target of the macro. Specifying an ID allows you to refer to that same footnote from multiple locations in the document. To make a reference to a previously defined footnote, specify the ID in the target without specifying text. Use the following syntax:
 
