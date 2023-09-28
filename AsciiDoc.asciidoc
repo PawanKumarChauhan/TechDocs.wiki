@@ -563,7 +563,11 @@ AsciiDoc provides the `footnote` macro for adding footnotes to the document. A f
 
 *Footnote macro syntax*
 
-The text of the footnote is defined between the square brackets of the `footnote` macro +(footnote:[text])+.
+The text of the footnote is defined between the square brackets of the `footnote` macro. Use the following syntax:
+
++(footnote:[text])+.
+
+*Examples*:
 
 +Firstfootnote:[This is the first footnote.]+
 
