@@ -30,6 +30,8 @@ Stuart Rackham, Matthew Peveler, Dan Allen, Michel Kramer, and others created As
 * Initial release: November 25, 2002
 * Stable release: 10.2.0 (May 22, 2022)
 
+https://en.wikipedia.org/wiki/AsciiDoc/[Click here] for more details.
+
 = AsciiDoc vs Markdown
 
 AsciiDoc is a suitable alternative to Markdown as the content grows and evolves. Following are the advantages of using AsciiDoc over Markdown:
@@ -77,8 +79,6 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/1484a1f8-60
 +This is [line-through]#strikethrough#.+
 
 +This is ^super^script.+
-
-+This is ~sub~script.+
 
 +This is ~sub~script.+
 
