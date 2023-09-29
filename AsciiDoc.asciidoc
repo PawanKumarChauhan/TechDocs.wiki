@@ -600,3 +600,15 @@ The `footnote` macro accepts an optional ID using the target of the macro. Speci
 footnote:id[1]
 
 footnote:id[1]
+
+.Table with code blocks
+
+|===
+
+|Simple text|Simple text|```Code block```
+
+|Simple text|Simple text|```Code block```
+
+|Simple text|Simple text|```Code block```
+
+|===
