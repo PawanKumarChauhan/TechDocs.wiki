@@ -15,3 +15,10 @@ DITA is:
 * A framework for expressing and enforcing structure.
 
 * A topic-based authoring (an aspect of structured authoring).
+
+# History
+
+DITA is maintained by Organization for the Advancement of Structured Information Standards (OASIS). The latest (current) version is 1.3, approved in December 2015. An errata document for DITA 1.3 was approved in June 2018.
+
+|Year|Action|
+|---|---|
