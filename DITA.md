@@ -22,3 +22,4 @@ DITA is maintained by Organization for the Advancement of Structured Information
 
 |**Year**|**Action**|
 |---|---|
+|March 2001|Introduced internally at IBM|
