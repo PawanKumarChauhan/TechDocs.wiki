@@ -33,3 +33,17 @@ DITA is maintained by Organization for the Advancement of Structured Information
 |19 June 2018|DITA 1.3 Errata 02 is approved by OASIS|
 
 [Click here](https://en.wikipedia.org/wiki/Darwin_Information_Typing_Architecture#History) for details.
+
+# DITA Open Toolkit (DITA-OT)
+
+DITA Open Toolkit is an open-source publishing engine. It is used for processing and generating DITA output.
+
+Content authored in DITA creates multiple output sources:
+
+* PDF
+
+* CHM
+
+* HTML
+
+* XHTML
