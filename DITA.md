@@ -23,3 +23,11 @@ DITA is maintained by Organization for the Advancement of Structured Information
 |**Year**|**Action**|
 |---|---|
 |March 2001|Introduced internally at IBM|
+|April 2004|OASIS formed a Technical Committee to explore and maintain DITA|
+|February 2005|IBM donated DITA Open Toolkit (DITA-OT)|
+|June 2005|DITA 1.0 approved as an OASIS standard|
+|August 2007|DITA 1.1 approved with <bookmap> element specialization|
+|December 2010|DITA 1.2 approved with structured learning for compatibility with eLearning standards|
+|17 December 2015|DITA 1.3 approved with new troubleshooting topic, release management, scoped keys, and other additions requested by the user community|
+|25 October 2016|DITA 1.3 Errata 01 is approved by OASIS|
+|19 June 2018|DITA 1.3 Errata 02 is approved by OASIS|
