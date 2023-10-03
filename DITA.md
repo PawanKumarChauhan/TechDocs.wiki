@@ -31,3 +31,5 @@ DITA is maintained by Organization for the Advancement of Structured Information
 |17 December 2015|DITA 1.3 approved with new troubleshooting topic, release management, scoped keys, and other additions requested by the user community|
 |25 October 2016|DITA 1.3 Errata 01 is approved by OASIS|
 |19 June 2018|DITA 1.3 Errata 02 is approved by OASIS|
+
+[Click here](https://en.wikipedia.org/wiki/Darwin_Information_Typing_Architecture#History) for details.
