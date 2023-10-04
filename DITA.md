@@ -143,7 +143,6 @@ Task Topic is categorized into the following types:
 `<title>`: contains a heading or label for the main parts of a topic.
 
 `<taskbody>`: the main body-level element inside a task topic.
-***
 
 **`<taskbody>` contains the following optional elements**:
 
