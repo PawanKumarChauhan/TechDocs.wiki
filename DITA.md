@@ -202,6 +202,8 @@ Task Topic is categorized into the following types:
 
 `<postreq>`: describes steps the user should perform after completing the current task.
 
+**Syntax**
+
 ![image](https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/4d1f1d27-9e91-4deb-84b9-8bc16669ed0f)
 
 ## Concept Topic
