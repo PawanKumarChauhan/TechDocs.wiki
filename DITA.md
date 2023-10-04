@@ -112,6 +112,8 @@ DITA Topics are categorized into the following information types:
 
 * [Reference Topic](#reference-topic)
 
+![image](https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/2580695f-a70a-4038-ad7c-9f54dc1bef0b)
+
 ## Task Topic
 
 ## Concept Topic
