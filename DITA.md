@@ -186,6 +186,24 @@ Task Topic is categorized into the following types:
 
 `<related-links>`: represent the related information links of a topic.
 
+**`<taskbody>` has a specific structure with the following elements in the same order**:
+
+`<prereq>`: describes information the user needs to initiate the task.
+
+`<context>`: provides background information for the task.
+
+`<steps>`: provides a series of steps to accomplish the task.
+
+`<steps-informal>`: provides unordered list of steps.
+
+`<result>`: describes the expected outcome for the task.
+
+`<example>`: provides an example that illustrates or supports the task.
+
+`<postreq>`: describes steps the user should perform after completing the current task.
+
+![image](https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/4d1f1d27-9e91-4deb-84b9-8bc16669ed0f)
+
 ## Concept Topic
 
 * Covers “why”, “when”, and “where”.
