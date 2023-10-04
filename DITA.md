@@ -34,6 +34,10 @@ DITA is maintained by Organization for the Advancement of Structured Information
 
 [Click here](https://en.wikipedia.org/wiki/Darwin_Information_Typing_Architecture#History) for details.
 
+# Oxygen XML Editor
+
+Oxygen XML Editor is a multi-platform XML editor that offers advanced DITA editing support. [Click here](https://www.oxygenxml.com/) for details.
+
 # DITA Open Toolkit (DITA-OT)
 
 DITA Open Toolkit is an open-source publishing engine for processing and generating DITA output.
@@ -57,10 +61,6 @@ Information architecture is the discipline of using structure in a meaningful wa
 Structured authoring is a standardized, methodological approach for creating content. Each piece of information is placed into tags, for example, `<tag>info</tag>`.
 
 Each piece of content is assigned a label that is specific to the information inside the label, for example, prerequisite information is labeled as `<prerequisite>prerequisite information</prerequisite>` instead of `<p>prerequisite information</p>`.
-
-# Oxygen XML Editor
-
-Oxygen XML Editor is a multi-platform XML editor that offers advanced DITA editing support. [Click here](https://www.oxygenxml.com/) for details.
 
 # DITA Building Blocks
 
