@@ -120,6 +120,16 @@ DITA Topics are categorized into the following information types:
 
 * Communicates prerequisite and contextual information.
 
+Task Topic is categorized into the following types:
+
+* [General Task Topic](#general-task-topic)
+
+* [Strict Task Topic](#strict-task-topic)
+
+### General Task Topic
+
+### Strict Task Topic
+
 ## Concept Topic
 
 * Covers “why”, “when”, and “where”.
