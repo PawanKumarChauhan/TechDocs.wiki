@@ -174,7 +174,7 @@ Task Topic is categorized into the following types:
 
 `<taskbody>`: the main body-level element inside a task topic.
 
-**<taskbody> contains the following optional elements**:
+**`<taskbody>` contains the following optional elements**:
 
 `<titlealts>`: allows the insertion of alternate titles.
 
