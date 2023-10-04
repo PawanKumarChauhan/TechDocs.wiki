@@ -95,3 +95,25 @@ Basic building blocks of DITA are:
 * Used by publishing tool (DITA-OT) for processing, publishing, and creating output.
 
 ![image](https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/3c31b9fd-4977-4f79-8c6b-6375bdb280d9)
+
+# DITA Information Types
+
+* Are the categories of information.
+
+* Provide the organizational framework and semantics for delivering content.
+
+* Used for procedures, policies, and documentation.
+
+DITA Topics are categorized into the following information types:
+
+* [Task Topic](#task-topic)
+
+* [Concept Topic](#concept-topic)
+
+* [Reference Topic](#reference-topic)
+
+## Task Topic
+
+## Concept Topic
+
+## Reference Topic
