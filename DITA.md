@@ -212,6 +212,26 @@ Task Topic is categorized into the following types:
 
 * Provides background information, overviews, and descriptions.
 
+### Glossary Entry
+
+* Specialization of the **Concept** information type.
+
+* Used for improving terminology information and management.
+
+**Structure**
+
+`<glossentry>`: the top-level element for a DITA glossary entry topic.
+
+`<glossterm>`: represents the glossary term.
+
+`<glossdef>`: represents the glossary definition.
+
+`<related-links>`: optional element, represents the related information links of a topic.
+
+**Syntax**
+
+![image](https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/1888521e-ffb5-4ba1-ac81-ce3a0d4f09ba)
+
 ## Reference Topic
 
 * Provides quick look-up information/facts.
