@@ -42,7 +42,7 @@ AsciiDoc is a suitable alternative to Markdown as the content grows and evolves.
 * Handles cases that Markdown doesn’t, such as a proper approach to inner-word markup, source code blocks, and block-level images
 * Offers power and flexibility without requiring the use of HTML or “flavors” for essential syntax such as tables, description lists, admonitions, table of contents, etc.
 
-= Syntaxx
+= Syntax
 
 == Headings
 
