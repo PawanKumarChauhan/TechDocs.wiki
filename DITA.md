@@ -58,6 +58,10 @@ Structured authoring is a standardized, methodological approach for creating con
 
 Each piece of content is assigned a label that is specific to the information inside the label, for example, prerequisite information is labeled as `<prerequisite>prerequisite information</prerequisite>` instead of `<p>prerequisite information</p>`.
 
+# Oxygen XML Editor
+
+Oxygen XML Editor is a multi-platform XML editor that offers advanced DITA editing support. [Click here](https://www.oxygenxml.com/) for details.
+
 # DITA Building Blocks
 
 Basic building blocks of DITA are:
