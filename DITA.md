@@ -93,3 +93,5 @@ Basic building blocks of DITA are:
 * Create relationships (sequential, hierarchical, and contextual) between topics.
 
 * Used by publishing tool (DITA-OT) for processing, publishing, and creating output.
+
+![image](https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/3c31b9fd-4977-4f79-8c6b-6375bdb280d9)
