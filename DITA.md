@@ -36,7 +36,7 @@ DITA is maintained by Organization for the Advancement of Structured Information
 
 # DITA Open Toolkit (DITA-OT)
 
-DITA Open Toolkit is an open-source publishing engine. It is used for processing and generating DITA output.
+DITA Open Toolkit is an open-source publishing engine for processing and generating DITA output.
 
 Content authored in DITA creates multiple output sources:
 
