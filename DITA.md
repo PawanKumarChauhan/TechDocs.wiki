@@ -62,11 +62,11 @@ Each piece of content is assigned a label that is specific to the information in
 
 Basic building blocks of DITA are:
 
-* Tags
+* [Tags](#tags)
 
-* Topics
+* [Topics](#topics)
 
-* Maps
+* [Maps](#maps)
 
 ![image](https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/5578b791-f3f2-4100-87fb-a8bc0c2f984c)
 
