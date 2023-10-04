@@ -139,15 +139,21 @@ Task Topic is categorized into the following types:
 **Structure**
 
 `<task>`: the top-level element for the general task topic.
+
 `<title>`: contains a heading or label for the main parts of a topic.
+
 `<taskbody>`: the main body-level element inside a task topic.
 
 `<taskbody>` contains the following optional elements:
 
 `<titlealts>`: allows the insertion of alternate titles.
+
 `<shortdesc>`: represents the purpose or theme of the topic.
+
 `<abstract>`: occurs between title and body, as the initial content of a topic.
+
 `<prolog>`: contains information (metadata) about a topic.
+
 `<related-links>`: represent the related information links of a topic.
 
 ### Strict Task Topic
