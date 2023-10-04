@@ -58,9 +58,6 @@ AsciiDoc is a suitable alternative to Markdown as the content grows and evolves.
 
 +====== This is Heading 6.+
 
-![image](https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/7c7f2b2f-0a3e-4717-9497-82cb5a3c4a54)
-
-
 https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/1484a1f8-60bb-4800-bb25-3790098ce650
 
 == Text formatting
