@@ -47,3 +47,13 @@ Content authored in DITA creates multiple output sources:
 * HTML
 
 * XHTML
+
+# Information Architecture
+
+Information architecture is the discipline of using structure in a meaningful way. It is used for refining and standardizing information strategy.
+
+# Structured Authoring
+
+Structured authoring is a standardized, methodological approach for creating content. Each piece of information is placed into tags, for example, `<tag>info</tag>`.
+
+Each piece of content is assigned a label that is specific to the information inside the label, for example, prerequisite information is labeled as `<prerequisite>prerequisite information</prerequisite>` instead of `<p>prerequisite information</p>`.
