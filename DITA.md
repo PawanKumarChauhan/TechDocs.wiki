@@ -156,6 +156,10 @@ Task Topic is categorized into the following types:
 
 `<related-links>`: represent the related information links of a topic.
 
+**Syntax**
+
+![image](https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/9220ba6a-3047-4136-b0e3-f8048017a2d8)
+
 ### Strict Task Topic
 
 ## Concept Topic
