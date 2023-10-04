@@ -214,7 +214,7 @@ Task Topic is categorized into the following types:
 
 ### Glossary Entry
 
-* Specialization of the **Concept** information type.
+* Specialization of the **_Concept_** information type.
 
 * Used for improving terminology information and management.
 
@@ -231,6 +231,20 @@ Task Topic is categorized into the following types:
 **Syntax**
 
 ![image](https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/1888521e-ffb5-4ba1-ac81-ce3a0d4f09ba)
+
+#### Acronyms Defined within Glossary Entry Topic
+
+The acronym elements of the glossentry topic include the following:
+
+`<glossterm>`: to enter the full text to which the acronym refers.
+
+`<glossSurfaceForm>`: to provide the appropriate rendering of the full text with the acronym.
+
+`<glossAcronym>`: to provide the acronym text.
+
+**Syntax**
+
+![image](https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/6a08d644-84fa-4147-86fc-7e267fe7f391)
 
 ## Reference Topic
 
