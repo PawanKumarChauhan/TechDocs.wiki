@@ -116,6 +116,18 @@ DITA Topics are categorized into the following information types:
 
 ## Task Topic
 
+* Provides step-by-step instructions.
+
+* Communicates prerequisite and contextual information.
+
 ## Concept Topic
 
+* Covers “why”, “when”, and “where”.
+
+* Provides background information, overviews, and descriptions.
+
 ## Reference Topic
+
+* Provides quick look-up information/facts.
+
+* Can be a table, but not necessary.
