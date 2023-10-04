@@ -69,3 +69,27 @@ Basic building blocks of DITA are:
 * Maps
 
 ![image](https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/5578b791-f3f2-4100-87fb-a8bc0c2f984c)
+
+## Tags
+
+* Also referred to as “elements”, “markup”.
+
+* Are the smallest units of XML.
+
+* May contain text, other tags, or both.
+
+## Topics
+
+* Collection of tags.
+
+* Standalone pieces of content.
+
+* Reused in multiple maps, or submaps.
+
+## Maps
+
+* Collection of topics.
+
+* Create relationships (sequential, hierarchical, and contextual) between topics.
+
+* Used by publishing tool (DITA-OT) for processing, publishing, and creating output.
