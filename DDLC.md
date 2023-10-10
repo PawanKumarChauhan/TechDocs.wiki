@@ -82,4 +82,22 @@ Following activities take place during this phase:
 
 ## Approval
 
+This is the seventh phase of the DDLC process that ensures the document is accurate, complete, and meets the purpose of the intended audience/customers. In this phase, a designated authority reviews the document and approves it for distribution and use.
+
+Following activities take place during this phase:
+
+* Review
+
+* Compliance
+
+* Approval
+
+* Sign-off
+
+* Version Control
+
+* Record Keeping
+
 ## Maintenance
+
+This is the eighth phase of the DDLC process in which
