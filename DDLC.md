@@ -28,4 +28,4 @@ This process:
 
 8. Maintenance
 
-![image](https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/fb906424-3852-4220-8097-c9078272bc9d)
+![image](https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/c138b5c0-9da9-4c47-9e3f-e01ea215ebf3)
