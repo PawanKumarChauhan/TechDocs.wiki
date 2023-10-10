@@ -9,3 +9,5 @@ This process:
 * helps improve the document quality, precision, and delivery time.
 
 * helps create understandable content, user-friendly, and high-quality documentation for the end users.
+
+# DDLC Phases
