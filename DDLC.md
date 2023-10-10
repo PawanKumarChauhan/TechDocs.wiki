@@ -50,6 +50,8 @@ This is the second phase of the DDLC process in which the technical team/stakeho
 
 ## Content Development
 
+This is the third phase of the DDLC process in which the technical writer develops content according to the **Analysis and Planning**, and **Designing** phases. Initial draft is prepared in this phase, hence known as the **drafting** phase.
+
 ## Proofreading and Editing
 
 ## Publishing
