@@ -70,7 +70,11 @@ Following activities take place during this phase:
 
 * Training
 
+* Communication
+
 * Change Management
+
+* Monitoring
 
 * Feedback
 
