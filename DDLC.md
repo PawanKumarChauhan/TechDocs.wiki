@@ -34,6 +34,16 @@ Following are the DDLC phases:
 
 ## Analysis and Planning
 
+This is the first phase of the DDLC process in which the technical writer gathers the information from the technical team/stakeholders for documentation. The technical team/stakeholders provide details about the product.
+
+The technical writer records all the details, and then analyzes and plans to phrase the content through:
+
+* Competitor analysis
+
+* Reference product document
+
+* Choice of tools (for example, authoring tool, tool for screenshots and creating diagrams, etc.)
+
 ## Designing
 
 ## Content Development
