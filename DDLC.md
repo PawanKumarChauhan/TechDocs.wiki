@@ -11,3 +11,19 @@ This process:
 * helps create understandable content, user-friendly, and high-quality documentation for the end users.
 
 # DDLC Phases
+
+1. Analysis and Planning
+
+2. Designing
+
+3. Content Development
+
+4. Proofreading and Editing
+
+5. Publishing
+
+6. Implementation
+
+7. Approval
+
+8. Maintenance
