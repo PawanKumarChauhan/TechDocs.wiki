@@ -64,7 +64,7 @@ This is the fifth phase of the DDLC process in which the document is published (
 
 This is the sixth phase of the DDLC process in which the document is distributed to its intended audience/customers for use.
 
-Following activities take place during the Implementation phase:
+Following activities take place during this phase:
 
 * Distribution
 
