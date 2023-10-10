@@ -31,3 +31,19 @@ Following are the DDLC phases:
 8. [Maintenance](#maintenance)
 
 ![image](https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/c138b5c0-9da9-4c47-9e3f-e01ea215ebf3)
+
+## Analysis and Planning
+
+## Designing
+
+## Content Development
+
+## Proofreading and Editing
+
+## Publishing
+
+## Implementation
+
+## Approval
+
+## Maintenance
