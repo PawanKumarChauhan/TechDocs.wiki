@@ -46,6 +46,8 @@ The technical writer records all the details, and then analyzes and plans to phr
 
 ## Designing
 
+This is the second phase of the DDLC process in which the technical team/stakeholders plan to design the templates, blueprints, or layouts for documentation. They plan on illustrations, videos, charts, tables, graphs, etc., to be added to create easy-to-read document for the end users.
+
 ## Content Development
 
 ## Proofreading and Editing
