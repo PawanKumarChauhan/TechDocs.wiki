@@ -12,6 +12,8 @@ This process:
 
 # DDLC Phases
 
+Following are the DDLC phases:
+
 1. [Analysis and Planning](#analysis-and-planning)
 
 2. [Designing](#designing)
