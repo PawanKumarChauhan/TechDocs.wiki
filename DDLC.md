@@ -58,6 +58,8 @@ This is the fourth phase of the DDLC process in which the technical writer team 
 
 ## Publishing
 
+This is the fifth phase of the DDLC process in which the document is published (online or offline) after final proofreading and editing, and verification from the technical team/stakeholders. The end users now have access to the document.
+
 ## Implementation
 
 ## Approval
