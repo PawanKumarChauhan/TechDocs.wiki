@@ -54,6 +54,8 @@ This is the third phase of the DDLC process in which the technical writer develo
 
 ## Proofreading and Editing
 
+This is the fourth phase of the DDLC process in which the technical writer team reads the document to detect spelling mistakes, grammatical and punctuation errors, etc., before the actual submission. The technical writer fixes the mistakes/errors and sends the document to the technical team/stakeholders for review.
+
 ## Publishing
 
 ## Implementation
