@@ -28,4 +28,4 @@ This process:
 
 8. Maintenance
 
-<mxGraphModel><root><mxCell id="0"/><mxCell id="1" parent="0"/><mxCell id="2" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="40" y="40" width="680" height="420" as="geometry"/></mxCell></root></mxGraphModel>
+![image](https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/fb906424-3852-4220-8097-c9078272bc9d)
