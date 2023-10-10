@@ -100,4 +100,4 @@ Following activities take place during this phase:
 
 ## Maintenance
 
-This is the eighth phase of the DDLC process in which
+This is the eighth phase of the DDLC process in which the document will be further modified to add new updates or improvements.
