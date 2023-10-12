@@ -2,13 +2,13 @@
 
 DDLC or Document Development Life Cycle is a systematic process of document creation that has a cyclic order.
 
-This process:
+This process helps:
 
-* simplifies complex topics.
+* simplify complex topics.
 
-* helps improve the document quality, precision, and delivery time.
+* improve the document quality, precision, and delivery time.
 
-* helps create understandable content, user-friendly, and high-quality documentation for the end users.
+* create understandable content, user-friendly, and high-quality documentation for the end users.
 
 # DDLC Phases
 
