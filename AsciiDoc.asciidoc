@@ -403,7 +403,7 @@ To create a table without the header row, enter all rows after the opening table
 |Column 1, Row 3|Column 2, Row 3|Column 3, Row 3
 |===
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/f26b87f9-7992-4b4f-9dce-cd4c656f32a1
+image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/f26b87f9-7992-4b4f-9dce-cd4c656f32a1[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/f26b87f9-7992-4b4f-9dce-cd4c656f32a1]
 
 === Table with the header row
 
@@ -431,7 +431,7 @@ To create a table with the header row, enter the first row directly after the op
 |Column 1, Row 3|Column 2, Row 3|Column 3, Row 3
 |===
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/7b679d81-9362-403f-bdb6-cc87c00c51f9
+image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/7b679d81-9362-403f-bdb6-cc87c00c51f9[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/7b679d81-9362-403f-bdb6-cc87c00c51f9]
 
 === Span columns in table without the header row
 
@@ -457,7 +457,7 @@ Here 2+ is the number of columns you want to span. To span three columns, use 3+
 2+|Span columns 1 and 2|Column 3, Row 2
 |===
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/1d2c6eb1-455b-4c8d-9b79-2b3ad034ed91
+image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/1d2c6eb1-455b-4c8d-9b79-2b3ad034ed91[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/1d2c6eb1-455b-4c8d-9b79-2b3ad034ed91]
 
 === Span columns in table with the header row
 
@@ -484,7 +484,7 @@ Here 2+ is the number of columns you want to span. To span three columns, use 3+
 2+|Span columns 1 and 2|Column 3, Row 2
 |===
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/b464812d-2499-4d09-be64-32483dc1a9b9
+image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/b464812d-2499-4d09-be64-32483dc1a9b9[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/b464812d-2499-4d09-be64-32483dc1a9b9]
 
 === Span rows in table without the header row
 
@@ -514,7 +514,7 @@ Column 3, Row 2
 |Column 2, Row 3|Column 3, Row 3
 |===
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/14a41c51-ea03-4bf0-9ac9-2f31b23d9bd9
+image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/14a41c51-ea03-4bf0-9ac9-2f31b23d9bd9[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/14a41c51-ea03-4bf0-9ac9-2f31b23d9bd9]
 
 === Span rows in table with the header row
 
@@ -544,7 +544,7 @@ Here .2+ is the number of rows you want to span. To span three rows, use .3+.
 |Column 2, Row 3|Column 3, Row 3
 |===
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/e4dbff8b-6e83-4849-a941-33d1bdc401aa
+image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/e4dbff8b-6e83-4849-a941-33d1bdc401aa[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/e4dbff8b-6e83-4849-a941-33d1bdc401aa]
 
 === Table with code blocks
 
@@ -576,7 +576,7 @@ To create a table with code blocks, use the following syntax:
 
 |===
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/0c3a18b2-89d5-4732-b38d-e0cc74deb186
+image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/0c3a18b2-89d5-4732-b38d-e0cc74deb186[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/0c3a18b2-89d5-4732-b38d-e0cc74deb186]
 
 == Code blocks
 
