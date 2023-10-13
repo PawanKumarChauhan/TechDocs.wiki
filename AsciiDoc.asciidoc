@@ -362,7 +362,9 @@ https://asciidoc.org/[AsciiDoc]
 
 +<<filename.adoc#sectionname,Text to display>>+
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/60d9e8b1-cea6-4104-acab-66c5cde89d08
+*Rendered as*:
+
+image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/60d9e8b1-cea6-4104-acab-66c5cde89d08[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/60d9e8b1-cea6-4104-acab-66c5cde89d08]
 
 === Link to a section on the same page
 
