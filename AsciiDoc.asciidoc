@@ -82,7 +82,9 @@ image::https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/c60b1145-d5
 
 +This is ~sub~script.+
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/038aa343-f362-42cc-96d0-2cee2b2fd225
+*Rendered as*:
+
+image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/038aa343-f362-42cc-96d0-2cee2b2fd225[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/038aa343-f362-42cc-96d0-2cee2b2fd225]
 
 == Lists
 
