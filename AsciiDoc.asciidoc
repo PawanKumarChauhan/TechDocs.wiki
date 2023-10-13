@@ -58,7 +58,7 @@ AsciiDoc is a suitable alternative to Markdown as the content grows and evolves.
 
 +====== This is Heading 6.+
 
-::[image](https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/d4bb9ee5-0a55-4a4b-8ae2-b69e9a79b02a)
+[image](https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/d4bb9ee5-0a55-4a4b-8ae2-b69e9a79b02a)
 
 
 https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/1484a1f8-60bb-4800-bb25-3790098ce650
