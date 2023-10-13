@@ -276,6 +276,16 @@ The inline image macro, indicated by a single colon (:), is used for displaying 
 
 image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/8f69f5fa-a544-44f5-bfc6-c730a23b2e71[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/8f69f5fa-a544-44f5-bfc6-c730a23b2e71]
 
+== Display an image using URL
+
+To display an image using URL, use the following syntax:
+
++image::URL[URL]+
+
+*Rendered as*:
+
+image::URL[URL]
+
 == Admonitions
 
 === NOTE
