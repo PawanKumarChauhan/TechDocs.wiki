@@ -262,7 +262,7 @@ Item 5:: This is item 5 description.
 
 *Note*: If the macro’s attribute list is empty (*e.g., image::imagename.imageformat[]*), the original sized image is displayed, which is aligned centrally on the page.
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/caa8e3ca-ee8e-48f9-b17b-5e5be771376f
+image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/caa8e3ca-ee8e-48f9-b17b-5e5be771376f[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/caa8e3ca-ee8e-48f9-b17b-5e5be771376f]
 
 == Icons
 
@@ -270,7 +270,7 @@ The inline image macro, indicated by a single colon (:), is used for displaying 
 
 +image:imagename.imageformat[,size]+
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/8f69f5fa-a544-44f5-bfc6-c730a23b2e71
+image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/8f69f5fa-a544-44f5-bfc6-c730a23b2e71[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/8f69f5fa-a544-44f5-bfc6-c730a23b2e71]
 
 == Admonitions
 
