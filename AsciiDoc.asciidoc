@@ -284,7 +284,7 @@ image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/8f69
 
 +====+
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/474d0ac7-9e98-4692-ad04-4845b064a1c8
+image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/474d0ac7-9e98-4692-ad04-4845b064a1c8[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/474d0ac7-9e98-4692-ad04-4845b064a1c8]
 
 === TIP
 
@@ -296,7 +296,7 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/474d0ac7-9e
 
 +====+
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/09c602d2-d55e-4b2d-91b1-368bdada7eac
+image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/09c602d2-d55e-4b2d-91b1-368bdada7eac[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/09c602d2-d55e-4b2d-91b1-368bdada7eac]
 
 === IMPORTANT
 
@@ -308,7 +308,7 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/09c602d2-d5
 
 +====+
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/9fea2765-86c1-454d-a4c9-2e764f35a55b
+image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/9fea2765-86c1-454d-a4c9-2e764f35a55b[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/9fea2765-86c1-454d-a4c9-2e764f35a55b]
 
 === CAUTION
 
@@ -320,7 +320,7 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/9fea2765-86
 
 +====+
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/25544796-d6a6-4fe9-9829-ba218ffa86e4
+image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/25544796-d6a6-4fe9-9829-ba218ffa86e4[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/25544796-d6a6-4fe9-9829-ba218ffa86e4]
 
 === WARNING
 
@@ -332,7 +332,7 @@ https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/25544796-d6
 
 +====+
 
-https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/f0c4e5fd-37fc-4559-be42-cc67614b7284
+image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/f0c4e5fd-37fc-4559-be42-cc67614b7284[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/f0c4e5fd-37fc-4559-be42-cc67614b7284]
 
 == Links
 
