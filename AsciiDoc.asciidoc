@@ -60,7 +60,7 @@ AsciiDoc is a suitable alternative to Markdown as the content grows and evolves.
 
 *Rendered as*:
 
-image::https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/c60b1145-d5e2-40da-991b-73b213cee9de[https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/c60b1145-d5e2-40da-991b-73b213cee9de]
+image::https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/408a7d2c-af1c-47fd-89f3-e043e0e5275d[https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/408a7d2c-af1c-47fd-89f3-e043e0e5275d]
 
 == Text formatting
 
