@@ -360,13 +360,11 @@ https://asciidoc.org/[AsciiDoc]
 
 === Link to pages/sections within the project
 
-+<<filename.adoc#sectionname,Text to display>>+
++<<file_name.adoc#section_name,Text to display>>+
 
 *Rendered as*:
 
-<<filename.adoc#sectionname,Text to display>>
-
-image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/60d9e8b1-cea6-4104-acab-66c5cde89d08[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/60d9e8b1-cea6-4104-acab-66c5cde89d08]
+<<file_name.adoc#section_name,Text to display>>
 
 === Link to a section on the same page
 
