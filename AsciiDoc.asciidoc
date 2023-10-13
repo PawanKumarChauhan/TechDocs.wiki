@@ -262,6 +262,8 @@ Item 5:: This is item 5 description.
 
 *Note*: If the macro’s attribute list is empty (*e.g., image::imagename.imageformat[]*), the original sized image is displayed, which is aligned centrally on the page.
 
+*Rendered as*:
+
 image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/caa8e3ca-ee8e-48f9-b17b-5e5be771376f[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/caa8e3ca-ee8e-48f9-b17b-5e5be771376f]
 
 == Icons
@@ -269,6 +271,8 @@ image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/caa8
 The inline image macro, indicated by a single colon (:), is used for displaying small images and icons directly in the flow of a sentence.
 
 +image:imagename.imageformat[,size]+
+
+*Rendered as*:
 
 image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/8f69f5fa-a544-44f5-bfc6-c730a23b2e71[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/8f69f5fa-a544-44f5-bfc6-c730a23b2e71]
 
@@ -284,6 +288,8 @@ image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/8f69
 
 +====+
 
+*Rendered as*:
+
 image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/474d0ac7-9e98-4692-ad04-4845b064a1c8[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/474d0ac7-9e98-4692-ad04-4845b064a1c8]
 
 === TIP
@@ -295,6 +301,8 @@ image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/474d
 +This is TIP.+
 
 +====+
+
+*Rendered as*:
 
 image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/09c602d2-d55e-4b2d-91b1-368bdada7eac[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/09c602d2-d55e-4b2d-91b1-368bdada7eac]
 
@@ -308,6 +316,8 @@ image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/09c6
 
 +====+
 
+*Rendered as*:
+
 image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/9fea2765-86c1-454d-a4c9-2e764f35a55b[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/9fea2765-86c1-454d-a4c9-2e764f35a55b]
 
 === CAUTION
@@ -320,6 +330,8 @@ image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/9fea
 
 +====+
 
+*Rendered as*:
+
 image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/25544796-d6a6-4fe9-9829-ba218ffa86e4[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/25544796-d6a6-4fe9-9829-ba218ffa86e4]
 
 === WARNING
@@ -331,6 +343,8 @@ image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/2554
 +This is WARNING.+
 
 +====+
+
+*Rendered as*:
 
 image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/f0c4e5fd-37fc-4559-be42-cc67614b7284[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/f0c4e5fd-37fc-4559-be42-cc67614b7284]
 
