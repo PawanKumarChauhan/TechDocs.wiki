@@ -254,27 +254,31 @@ Item 5:: This is item 5 description.
 
 == Images
 
+To insert images, use the following syntax:
+
 +image::imagename.imageformat[,size,align]+
 
 *size*: the maximum width of the image
 
 *align*: left, right, or center (*align=left, right, or center*)
 
-*Note*: If the macro’s attribute list is empty (*e.g., image::imagename.imageformat[]*), the original sized image is displayed, which is aligned centrally on the page.
+*Note*: If the macro’s attribute list is empty (e.g., *image::imagename.imageformat[]*), the original sized image is displayed, which is aligned centrally on the page.
 
 *Rendered as*:
 
-image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/caa8e3ca-ee8e-48f9-b17b-5e5be771376f[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/caa8e3ca-ee8e-48f9-b17b-5e5be771376f]
+image::https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/64e6ea36-0823-4480-98f7-12fa27688c4a[https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/64e6ea36-0823-4480-98f7-12fa27688c4a]
 
 == Icons
 
 The inline image macro, indicated by a single colon (:), is used for displaying small images and icons directly in the flow of a sentence.
 
+To insert icons, use the following syntax:
+
 +image:imagename.imageformat[,size]+
 
 *Rendered as*:
 
-image::https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/8f69f5fa-a544-44f5-bfc6-c730a23b2e71[https://github.com/PawanKumarChauhan/TechnicalWriter/assets/62641560/8f69f5fa-a544-44f5-bfc6-c730a23b2e71]
+image::https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/e6bacc48-e286-4a15-9f9b-721871f7b2c6[https://github.com/PawanKumarChauhan/TechDocs/assets/62641560/e6bacc48-e286-4a15-9f9b-721871f7b2c6]
 
 == Display an image using URL
 
